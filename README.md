@@ -32,11 +32,14 @@ customer purchases, quantities, and prices.
 - Dynamic segmentation ensures accurate customer classification as behavior evolves
 
 ## Project Structure
+
+```text
 customer-segmentation-eda/
 ├── data/
 ├── notebooks/
 ├── README.md
 ├── requirements.txt
+```text
 
 
 ## How to Run
