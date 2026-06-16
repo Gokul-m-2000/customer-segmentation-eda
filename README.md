@@ -39,7 +39,7 @@ customer-segmentation-eda/
 ├── notebooks/
 ├── README.md
 ├── requirements.txt
-```text
+```
 
 
 ## How to Run
