@@ -1,49 +1,74 @@
-# Customer Segmentation & Revenue Concentration Analysis
+# Customer Segmentation & Retail Analytics
 
 ## Overview
-This project analyzes customer purchasing behavior to identify revenue
-concentration and perform dynamic monthly customer segmentation.
 
-The analysis applies cumulative (Pareto) techniques to classify customers
-into VIP, MID, and LOW segments based on their contribution to monthly revenue.
+This repository contains two customer analytics projects built using an online retail transactional dataset:
+
+1. **Customer Revenue Segmentation Analysis**
+
+   * Pareto (80/20) revenue analysis
+   * Dynamic monthly customer segmentation (VIP, MID, LOW)
+   * Revenue concentration analysis
+   * Segment-wise revenue trends over time
+
+2. **RFM Customer Segmentation Analysis**
+
+   * Recency, Frequency, Monetary (RFM) scoring
+   * Customer value segmentation
+   * Revenue contribution by RFM groups
+   * Customer behavior and retention insights
 
 ## Objectives
-- Analyze customer revenue distribution
-- Identify revenue concentration using cumulative analysis
-- Perform dynamic monthly customer segmentation
-- Visualize segment-level revenue contribution over time
 
-## Dataset
-The project uses an online retail transactional dataset containing
-customer purchases, quantities, and prices.
+* Understand customer purchasing behavior
+* Identify high-value customers
+* Analyze revenue concentration patterns
+* Perform customer segmentation using multiple approaches
+* Generate actionable business insights from transactional data
 
-## Key Techniques
-- Pandas groupby and aggregation
-- Cumulative revenue (Pareto) analysis
-- Dynamic customer segmentation
-- Time-based analysis (monthly aggregation)
-- Data visualization using Matplotlib and Seaborn
+## Techniques Used
+
+* Data Cleaning & Preprocessing
+* Exploratory Data Analysis (EDA)
+* Pareto Analysis
+* Dynamic Customer Segmentation
+* RFM Analysis
+* GroupBy Aggregations
+* Heatmaps & Correlation Analysis
+* Data Visualization with Matplotlib and Seaborn
 
 ## Key Insights
-- Revenue is highly concentrated among a small fraction of customers
-- VIP customers consistently contribute the majority of monthly revenue
-- Segment-level revenue shares remain stable over time, indicating persistent
-  revenue concentration
-- Dynamic segmentation ensures accurate customer classification as behavior evolves
+
+* A small percentage of customers contribute a large share of total revenue.
+* VIP customers consistently generate the majority of monthly sales.
+* Customer value distribution is highly skewed toward a few high-spending customers.
+* RFM analysis effectively identifies loyal, high-value, and at-risk customers.
+* Revenue contribution increases significantly with higher Frequency and Monetary scores.
+
+## Tech Stack
+
+* Python
+* Pandas
+* NumPy
+* Matplotlib
+* Seaborn
+* Jupyter Notebook
 
 ## Project Structure
-
 ```text
 customer-segmentation-eda/
 ├── data/
 ├── notebooks/
+│   ├── eda_customer_transactions.ipynb
+│   └── customer_segmentation_rfm.ipynb
 ├── README.md
-├── requirements.txt
+└── requirements.txt
 ```
 
-
 ## How to Run
+
 1. Clone the repository
 2. Create a virtual environment
 3. Install dependencies using `requirements.txt`
-4. Run the notebook in Jupyter
+4. Launch Jupyter Notebook
+5. Run either notebook inside the `notebooks/` folder
